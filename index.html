@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>BrainGrapes — Old soul. New tricks.</title>
+  <meta name="description" content="BrainGrapes is a UK web studio building modern, beautiful websites for businesses the internet left behind.">
+
+  <!-- Fonts: Fraunces (classical display), Plus Jakarta Sans (UI), JetBrains Mono (technical captions) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <!-- ======================== LOADER ======================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <p class="caption loader__caption">EXHIBIT 00 — LOADING THE COLLECTION</p>
+      <p class="loader__count" id="loaderCount">0</p>
+      <div class="loader__bar"><span id="loaderBar"></span></div>
+    </div>
+  </div>
+
+  <!-- ======================== CUSTOM CURSOR ======================== -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+    <span class="cursor__label" id="cursorLabel"></span>
+  </div>
+
+  <!-- ======================== 3D SCENE (fixed, behind content) ======================== -->
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <!-- ======================== NAV ======================== -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#idea" data-hover>
+      <img src="assets/logo-mark.png" alt="BrainGrapes bust logo" class="nav__mark">
+      <span class="nav__word">BrainGrapes</span>
+    </a>
+    <nav class="nav__links" aria-label="Main navigation">
+      <a href="#problem" data-hover>The Problem</a>
+      <a href="#craft" data-hover>The Craft</a>
+      <a href="#proof" data-hover>The Proof</a>
+    </nav>
+    <a class="btn btn--nav" href="#contact" data-hover data-magnetic>Start a project</a>
+  </header>
+
+  <main id="main">
+
+    <!-- ======================== CHAPTER 1 · THE IDEA ======================== -->
+    <section class="chapter hero" id="idea">
+      <div class="hero__inner">
+        <p class="caption" data-reveal>EXHIBIT 01 — THE IDEA · EST. UNITED KINGDOM</p>
+        <h1 class="hero__title">
+          <span class="line"><span data-split>Old soul.</span></span>
+          <span class="line line--accent"><span data-split><em>New tricks.</em></span></span>
+        </h1>
+        <p class="hero__sub" data-reveal>
+          BrainGrapes is a UK web studio building modern, beautiful websites
+          for businesses the internet left behind.
+        </p>
+        <!-- Static fallback if WebGL is unavailable -->
+        <img src="assets/logo-full.png" alt="BrainGrapes — classical bust with a brain of grapes" class="hero__fallback">
+      </div>
+      <div class="hero__scrollcue" data-reveal>
+        <span class="caption">SCROLL TO WALK THE GALLERY</span>
+        <span class="hero__scrollline"></span>
+      </div>
+    </section>
+
+    <!-- ======================== CHAPTER 2 · THE PROBLEM (pinned horizontal gallery) ======================== -->
+    <section class="chapter problem" id="problem">
+      <div class="problem__pin" id="problemPin">
+        <div class="problem__head">
+          <p class="caption" data-reveal>EXHIBIT 02 — THE PROBLEM</p>
+          <h2 class="h2" data-reveal>The web moved on.<br><em>Some websites didn’t.</em></h2>
+        </div>
+        <div class="problem__track" id="problemTrack">
+          <article class="artefact" data-hover data-cursor="INSPECT">
+            <div class="artefact__frame artefact__frame--beige">
+              <div class="artefact__mock">
+                <span class="artefact__mockbar"></span>
+                <span class="artefact__mocktext">Welcome to our Web Site!!</span>
+                <span class="artefact__mockcounter">Visitor No. 004012</span>
+              </div>
+            </div>
+            <div class="artefact__plaque">
+              <p class="caption">ARTEFACT A</p>
+              <h3>Website, circa 2009</h3>
+              <p>Beige. Centred Times New Roman. A visitor counter, proudly stuck.
+                 Last updated when Gordon Brown was Prime Minister.</p>
+            </div>
+          </article>
+
+          <article class="artefact" data-hover data-cursor="INSPECT">
+            <div class="artefact__frame artefact__frame--pixel">
+              <div class="artefact__mock artefact__mock--pixel">
+                <span class="artefact__pixelbanner">★ GRAND OPENING ★</span>
+              </div>
+            </div>
+            <div class="artefact__plaque">
+              <p class="caption">ARTEFACT B</p>
+              <h3>The pixelated banner</h3>
+              <p>Stretched to fit since 2014. On a phone, it reads like a ransom note.
+                 Customers judge in 0.05 seconds. This loses in 0.04.</p>
+            </div>
+          </article>
+
+          <article class="artefact" data-hover data-cursor="INSPECT">
+            <div class="artefact__frame artefact__frame--ie">
+              <div class="artefact__mock artefact__mock--ie">
+                <span class="artefact__ie">“Best viewed in<br>Internet Explorer”</span>
+              </div>
+            </div>
+            <div class="artefact__plaque">
+              <p class="caption">ARTEFACT C</p>
+              <h3>The museum piece</h3>
+              <p>Internet Explorer retired in 2022. Some websites are still holding the door for it.
+                 Yours deserves better company.</p>
+            </div>
+          </article>
+
+          <article class="artefact artefact--turn">
+            <div class="artefact__plaque artefact__plaque--turn">
+              <p class="caption">END OF EXHIBIT 02</p>
+              <h3><em>Sound familiar?</em></h3>
+              <p>If any of this is uncomfortably close to home — good news.
+                 That’s exactly the kind of website we love to rescue.</p>
+              <a class="btn" href="#craft" data-hover data-magnetic>See how we fix it</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CHAPTER 3 · THE CRAFT ======================== -->
+    <section class="chapter craft" id="craft">
+      <div class="craft__head">
+        <p class="caption" data-reveal>EXHIBIT 03 — THE CRAFT</p>
+        <h2 class="h2" data-reveal>Two disciplines.<br><em>One obsession.</em></h2>
+      </div>
+      <div class="craft__wings">
+        <article class="wing" data-hover data-cursor="EXPLORE" data-reveal>
+          <p class="caption wing__num">WING I</p>
+          <h3 class="wing__title">Web <em>Design</em></h3>
+          <p class="wing__body">
+            The thinking before the pixels. We design websites that look expensive,
+            read clearly and make people trust you before they’ve scrolled once.
+          </p>
+          <ul class="wing__list">
+            <li>Brand-led visual design</li>
+            <li>Layout, typography &amp; art direction</li>
+            <li>Mobile-first, conversion-minded</li>
+            <li>Designed around your customers, not trends</li>
+          </ul>
+        </article>
+        <article class="wing wing--dev" data-hover data-cursor="EXPLORE" data-reveal>
+          <p class="caption wing__num">WING II</p>
+          <h3 class="wing__title">Web <em>Development</em></h3>
+          <p class="wing__body">
+            The engineering behind the beauty. Fast, modern, hand-built sites —
+            no bloated templates, no mystery plugins, nothing held together with tape.
+          </p>
+          <ul class="wing__list">
+            <li>Hand-coded, lightning-fast pages</li>
+            <li>Built to rank on Google</li>
+            <li>Works on every device, every browser</li>
+            <li>Easy for you to update — or we’ll do it</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================== CHAPTER 4 · THE PROOF ======================== -->
+    <section class="chapter proof" id="proof">
+      <div class="proof__head">
+        <p class="caption" data-reveal>EXHIBIT 04 — THE PROOF</p>
+        <h2 class="h2" data-reveal>Recent <em>acquisitions.</em></h2>
+        <p class="proof__sub" data-reveal>Selected work from the BrainGrapes collection.</p>
+      </div>
+      <div class="proof__grid">
+        <article class="case" data-tilt data-hover data-cursor="VIEW" data-reveal>
+          <div class="case__frame">
+            <div class="case__art case__art--smh"><span>SMH</span></div>
+          </div>
+          <div class="case__plaque">
+            <p class="caption">CASE STUDY 01</p>
+            <h3>SMH</h3>
+            <p>A dated presence rebuilt from the ground up — modern design,
+               faster loading, and a site that finally matches the standard of the work.</p>
+          </div>
+        </article>
+        <article class="case" data-tilt data-hover data-cursor="VIEW" data-reveal>
+          <div class="case__frame">
+            <div class="case__art case__art--formedia"><span>For&nbsp;Media</span></div>
+          </div>
+          <div class="case__plaque">
+            <p class="caption">CASE STUDY 02</p>
+            <h3>For Media</h3>
+            <p>A clean, confident site for a media company — built to load fast,
+               look sharp on every screen and turn visitors into enquiries.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================== CHAPTER 5 · THE INVITATION ======================== -->
+    <section class="chapter invite" id="contact">
+      <div class="invite__inner">
+        <p class="caption" data-reveal>EXHIBIT 05 — THE INVITATION</p>
+        <h2 class="invite__title">
+          <span class="line"><span data-split>Your site belongs</span></span>
+          <span class="line"><span data-split>in a museum.</span></span>
+          <span class="line line--accent"><span data-split><em>Let’s fix that.</em></span></span>
+        </h2>
+        <p class="invite__sub" data-reveal>
+          Tell us about your business and we’ll reply with honest, jargon-free advice —
+          and a clear idea of what a modern website could do for you.
+        </p>
+
+        <!-- Replace YOUR_FORM_ID with your real Formspree ID -->
+        <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-reveal>
+          <div class="form__row">
+            <label class="form__field">
+              <span class="caption">YOUR NAME</span>
+              <input type="text" name="name" required autocomplete="name" data-hover>
+            </label>
+            <label class="form__field">
+              <span class="caption">YOUR EMAIL</span>
+              <input type="email" name="email" required autocomplete="email" data-hover>
+            </label>
+          </div>
+          <label class="form__field">
+            <span class="caption">TELL US ABOUT YOUR WEBSITE (OR THE ONE YOU WISH YOU HAD)</span>
+            <textarea name="message" rows="4" required data-hover></textarea>
+          </label>
+          <button class="btn btn--big" type="submit" data-hover data-magnetic>Send it to the studio</button>
+        </form>
+
+        <p class="invite__alt" data-reveal>
+          Prefer email? <a href="mailto:tom@braingrapes.co.uk" data-hover>tom@braingrapes.co.uk</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <p class="caption">© BrainGrapes <span id="year">2026</span> — UNITED KINGDOM</p>
+    <p class="caption footer__mid">CURATED &amp; BUILT BY BRAINGRAPES</p>
+    <a class="caption" href="#idea" data-hover>BACK TO THE ENTRANCE ↑</a>
+  </footer>
+
+  <!-- Libraries (CDN, no build step) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+  <!-- Photoscanned marble bust (CC0, Poly Haven) embedded as data — see assets/bust/ -->
+  <script src="assets/bust/bust-data.js"></script>
+
+  <script src="js/main.js"></script>
+  <script src="js/scene.js"></script>
+</body>
+</html>
